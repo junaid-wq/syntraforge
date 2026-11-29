@@ -1,0 +1,13 @@
+{
+  "name": "syntraforge-frontend",
+  "version": "1.0.0",
+  "description": "SyntraForge - Client-side web media engineering tools",
+  "private": true,
+  "scripts": {
+    "build": "echo 'Static site - no build required'",
+    "dev": "echo 'Static site - serve with any static server'"
+  },
+  "dependencies": {
+    "@vercel/analytics": "^1.4.1"
+  }
+}
