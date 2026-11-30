@@ -1,6 +1,13 @@
 {
   "routes": [
     {
+      "src": "^/p-frame-([a-z0-9-]+?)(?:\\.html)?/?$",
+      "status": 308,
+      "headers": {
+        "Location": "https://frame.syntraforge.me/$1"
+      }
+    },
+    {
       "has": [
         {
           "value": "syntraforge.me",

@@ -2,46 +2,13 @@
 <html lang="en" class="dark scroll-smooth">
 <head>
 <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <script src="https://cdn.tailwindcss.com"></script>
-  <script type="application/ld+json">
-  {
-    "@context": "https://schema.org",
-    "@graph": [
-      {
-        "@type": "TechArticle",
-        "headline": "Client-Side Image Compression: How Browser Encoders Reduce File Size Without Server Uploads",
-        "description": "Technical engineering guide on browser-based Canvas image compression, chroma subsampling, target KB sizing for portals, and Core Web Vitals optimization.",
-        "url": "https://syntraforge.me/guides/image-compression-guide",
-        "author": { "@type": "Organization", "name": "SyntraForge Engineering" },
-        "publisher": { "@type": "Organization", "name": "SyntraForge", "url": "https://syntraforge.me/" }
-      },
-      {
-        "@type": "FAQPage",
-        "mainEntity": [
-          {
-            "@type": "Question",
-            "name": "Why does WebP achieve smaller file sizes than JPEG at equal visual quality?",
-            "acceptedAnswer": { "@type": "Answer", "text": "WebP uses VP8 intra-frame predictive coding, predicting pixel blocks from neighboring already-decoded blocks before applying frequency quantization, which reduces file size by 25% to 35% compared to standard DCT JPEG." }
-          },
-          {
-            "@type": "Question",
-            "name": "How can I compress a photo under 50 KB without making text unreadable?",
-            "acceptedAnswer": { "@type": "Answer", "text": "First resize pixel dimensions to match the required display box (for example, 600x600 px instead of 4000x3000 px), then encode to JPEG or WebP at quality 0.75–0.82 so quantization artifacts stay minimal." }
-          }
-        ]
-      }
-    ]
-  }
-  </script>
-  <meta name="google-adsense-account" content="ca-pub-4317028384309274" />
-  <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-4317028384309274" crossorigin="anonymous"></script>
 <!-- SEO-GEO-START -->
   <title>Client-Side Image Compression &amp; KB Sizing Guide (WebP, JPEG, PNG) | SyntraForge</title>
   <meta name="description" content="Technical engineering guide on browser-based Canvas image compression, chroma subsampling, target KB sizing for portals, and Core Web Vitals optimization." />
   <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1" />
   <meta name="author" content="Mohammad Junaid" />
   <meta name="application-name" content="SyntraForge" />
+  <meta name="google-adsense-account" content="ca-pub-4317028384309274" />
   <link rel="canonical" href="https://syntraforge.me/guides/image-compression-guide" />
   <meta property="og:type" content="article" />
   <meta property="og:site_name" content="SyntraForge" />
@@ -52,8 +19,11 @@
   <meta name="twitter:card" content="summary_large_image" />
   <meta name="twitter:title" content="Client-Side Image Compression &amp; KB Sizing Guide (WebP, JPEG, PNG) | SyntraForge" />
   <meta name="twitter:description" content="Technical engineering guide on browser-based Canvas image compression, chroma subsampling, target KB sizing for portals, and Core Web Vitals optimization." />
-  <script type="application/ld+json" data-syntra-geo="1">{"@context":"https://schema.org","@graph":[{"@type":"Organization","@id":"https://syntraforge.me/#org","name":"SyntraForge","url":"https://syntraforge.me/","sameAs":["https://github.com/junaid-wq","https://hashvex.tech/"]},{"@type":"TechArticle","@id":"https://syntraforge.me/guides/image-compression-guide#page","headline":"Client-Side Image Compression: How Browser Encoders Reduce File Size Without Server Uploads","name":"Client-Side Image Compression & KB Sizing Guide (WebP, JPEG, PNG) | SyntraForge","url":"https://syntraforge.me/guides/image-compression-guide","description":"Technical engineering guide on browser-based Canvas image compression, chroma subsampling, target KB sizing for portals, and Core Web Vitals optimization.","dateModified":"2026-11-29","author":{"@type":"Person","name":"Mohammad Junaid","url":"https://github.com/junaid-wq"},"publisher":{"@id":"https://syntraforge.me/#org"}},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"SyntraForge","item":"https://syntraforge.me/"},{"@type":"ListItem","position":2,"name":"Client-Side Image Compression: How Browser Encoders Reduce File Size Without Server Uploads","item":"https://syntraforge.me/guides/image-compression-guide"}]}]}</script>
+  <script type="application/ld+json" data-syntra-geo="1">{"@context":"https://schema.org","@graph":[{"@type":"Organization","@id":"https://syntraforge.me/#org","name":"SyntraForge","url":"https://syntraforge.me/","sameAs":["https://github.com/junaid-wq","https://hashvex.tech/","https://skewlux.dev/"]},{"@type":"TechArticle","@id":"https://syntraforge.me/guides/image-compression-guide#article","headline":"Client-Side Image Compression & KB Sizing Guide (WebP, JPEG, PNG)","url":"https://syntraforge.me/guides/image-compression-guide","description":"Technical engineering guide on browser-based Canvas image compression, chroma subsampling, target KB sizing for portals, and Core Web Vitals optimization.","author":{"@type":"Person","name":"Mohammad Junaid"},"publisher":{"@id":"https://syntraforge.me/#org"},"dateModified":"2026-11-30"},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"SyntraForge","item":"https://syntraforge.me/"},{"@type":"ListItem","position":2,"name":"Client-Side Image Compression & KB Sizing Guide (WebP, JPEG, PNG)","item":"https://syntraforge.me/guides/image-compression-guide"}]}]}</script>
 <!-- SEO-GEO-END -->
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-4317028384309274" crossorigin="anonymous"></script>
 </head>
 <body class="bg-[#090d16] text-slate-100 min-h-screen flex flex-col font-sans antialiased">
   <header class="border-b border-slate-800/80 bg-[#090d16]/90 backdrop-blur sticky top-0 z-40">
