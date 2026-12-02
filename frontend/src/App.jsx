@@ -1,4 +1,5 @@
 ﻿import React, { useState, useRef, useEffect, useCallback } from "react";
+import { Analytics } from '@vercel/analytics/react';
 
 export default function App() {
   const [videoSrc, setVideoSrc] = useState(null);
@@ -432,6 +433,7 @@ export default function App() {
       <footer className="border-t border-slate-900 bg-slate-950 py-6 text-center text-xs text-slate-500">
         <p>© 2026 SyntraForge. Pure client-side browser utilities for creators & editors.</p>
       </footer>
+      <Analytics />
     </div>
   );
 }
