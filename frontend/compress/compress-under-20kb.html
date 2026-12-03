@@ -151,6 +151,21 @@
                 </div>
               </div>
 
+                            <!-- Auto-Target KB & Portal Presets -->
+              <div class="space-y-2 pb-3 mb-3 border-b border-slate-200" data-sf-kb-presets="1">
+                <div class="flex justify-between items-center text-xs">
+                  <label class="font-bold text-slate-700">Auto-Fit Max File Size (KB)</label>
+                  <span id="targetKbBadge" class="font-mono font-black text-emerald-700 bg-emerald-100 px-2.5 py-0.5 rounded-full text-[11px]">Cap: 20 KB</span>
+                </div>
+                <div class="grid grid-cols-3 sm:grid-cols-5 gap-1.5" id="kbPresetGroup">
+                  <button type="button" data-kb="20" class="kb-preset-btn px-2 py-1.5 rounded-lg text-[11px] font-bold border transition-colors">20 KB<span class="block text-[9px] font-medium opacity-80">SSC/UPSC Sign</span></button>
+                  <button type="button" data-kb="50" class="kb-preset-btn px-2 py-1.5 rounded-lg text-[11px] font-bold border transition-colors">50 KB<span class="block text-[9px] font-medium opacity-80">Exam Photo</span></button>
+                  <button type="button" data-kb="100" class="kb-preset-btn px-2 py-1.5 rounded-lg text-[11px] font-bold border transition-colors">100 KB<span class="block text-[9px] font-medium opacity-80">GATE/Forms</span></button>
+                  <button type="button" data-kb="200" class="kb-preset-btn px-2 py-1.5 rounded-lg text-[11px] font-bold border transition-colors">200 KB<span class="block text-[9px] font-medium opacity-80">ID/Docs</span></button>
+                  <button type="button" data-kb="0" class="kb-preset-btn px-2 py-1.5 rounded-lg text-[11px] font-bold border transition-colors">Manual<span class="block text-[9px] font-medium opacity-80">Slider Only</span></button>
+                </div>
+                <p id="autoFitStatus" class="text-[11px] text-slate-500 font-medium">Auto-solver active: automatically balances quality &amp; resolution to stay strictly under 20 KB.</p>
+              </div>
               <!-- Format Select -->
               <div class="space-y-1.5">
                 <label class="text-xs font-bold text-slate-700">Target Output Format</label>
@@ -304,13 +319,7 @@
     <a href="https://audio.syntraforge.me/" class="hover:underline">AudioTrim Editor →</a>
   </div>
 </nav>
-<section id="sf-evergreen-faq" aria-label="Frequently Asked Questions" class="w-full my-6 p-5 bg-slate-950/60 border border-slate-800/80 rounded-2xl text-left">
-  <div class="text-[10px] font-mono uppercase tracking-widest text-indigo-400 mb-3">FREQUENTLY ASKED QUESTIONS &amp; QUICK GUIDE</div>
-  <div class="grid grid-cols-1 gap-3">
-    <div class="p-3.5 rounded-xl bg-slate-900/50 border border-slate-800/70"><h4 class="text-xs font-semibold text-white mb-1">What free online browser tools are included in SyntraForge?</h4><p class="text-xs text-slate-300 leading-relaxed">SyntraForge provides a fast, zero-install suite of client-side utilities including a 4K Video Frame Extractor, Lossless Image Compressor, Permanent QR Code Generator, and Precision MP3 Audio Trimmer.</p></div>
-    <div class="p-3.5 rounded-xl bg-slate-900/50 border border-slate-800/70"><h4 class="text-xs font-semibold text-white mb-1">Do SyntraForge tools require sign-up, watermarks, or file uploads?</h4><p class="text-xs text-slate-300 leading-relaxed">No. Every tool runs 100% free in your browser without accounts, watermarks, or server uploads—keeping your files fast and completely private.</p></div>
-  </div>
-</section>
+
 <section class="w-full my-6 p-5 bg-slate-900/70 border border-slate-800 rounded-2xl text-left">
   <div class="flex flex-col sm:flex-row sm:items-center sm:justify-between gap-4">
     <div>
@@ -370,6 +379,34 @@
       </div>
     </section>
 -->
+      <section data-sf-exam-table="1" aria-label="Government Exam and Portal Image Size Requirements" class="w-full bg-slate-900/80 border border-slate-800 rounded-3xl p-5 sm:p-7 text-left space-y-4">
+      <div class="flex flex-col sm:flex-row sm:items-center sm:justify-between gap-2">
+        <div>
+          <span class="text-[10px] font-mono uppercase tracking-widest text-purple-400">2026 PORTAL COMPLIANCE CHEAT SHEET</span>
+          <h2 class="text-lg sm:text-xl font-extrabold text-white mt-0.5">Exact Photo &amp; Signature KB Limits for Indian Exams &amp; Portals</h2>
+        </div>
+        <span class="text-xs text-slate-400">100% Client-Side &bull; Zero Server Upload</span>
+      </div>
+      <div class="overflow-x-auto">
+        <table class="w-full text-left border-collapse text-xs sm:text-sm">
+          <thead>
+            <tr class="border-b border-slate-700 text-slate-300">
+              <th class="py-2.5 px-3 font-bold">Portal / Exam</th>
+              <th class="py-2.5 px-3 font-bold">Photo Size Limit</th>
+              <th class="py-2.5 px-3 font-bold">Signature Size Limit</th>
+              <th class="py-2.5 px-3 font-bold">Recommended Dimensions &amp; Format</th>
+            </tr>
+          </thead>
+          <tbody class="divide-y divide-slate-800 text-slate-300">
+            <tr><td class="py-2.5 px-3 font-semibold text-white">UPSC (CSE / NDA / CDS)</td><td class="py-2.5 px-3 text-emerald-400 font-mono">20 KB &ndash; 300 KB</td><td class="py-2.5 px-3 text-emerald-400 font-mono">20 KB &ndash; 300 KB</td><td class="py-2.5 px-3">350&times;350 px to 1000&times;1000 px (JPG/JPEG)</td></tr>
+            <tr><td class="py-2.5 px-3 font-semibold text-white">SSC (CGL / CHSL / GD / MTS)</td><td class="py-2.5 px-3 text-emerald-400 font-mono">20 KB &ndash; 50 KB</td><td class="py-2.5 px-3 text-emerald-400 font-mono">10 KB &ndash; 20 KB</td><td class="py-2.5 px-3">3.5 cm &times; 4.5 cm photo; 4.0 cm &times; 2.0 cm sign (JPG)</td></tr>
+            <tr><td class="py-2.5 px-3 font-semibold text-white">IBPS / SBI PO &amp; Clerk</td><td class="py-2.5 px-3 text-emerald-400 font-mono">20 KB &ndash; 50 KB</td><td class="py-2.5 px-3 text-emerald-400 font-mono">10 KB &ndash; 20 KB</td><td class="py-2.5 px-3">200&times;230 px photo; 140&times;60 px sign (JPG/JPEG)</td></tr>
+            <tr><td class="py-2.5 px-3 font-semibold text-white">GATE / NTA (JEE / NEET)</td><td class="py-2.5 px-3 text-emerald-400 font-mono">10 KB &ndash; 200 KB</td><td class="py-2.5 px-3 text-emerald-400 font-mono">4 KB &ndash; 30 KB</td><td class="py-2.5 px-3">3.5 cm &times; 4.5 cm, white background (JPG/JPEG)</td></tr>
+            <tr><td class="py-2.5 px-3 font-semibold text-white">Indian Passport Seva / PAN</td><td class="py-2.5 px-3 text-emerald-400 font-mono">20 KB &ndash; 50 KB</td><td class="py-2.5 px-3 text-emerald-400 font-mono">10 KB &ndash; 20 KB</td><td class="py-2.5 px-3">2&times;2 inch (Passport) / 213&times;213 px PAN (JPEG)</td></tr>
+          </tbody>
+        </table>
+      </div>
+    </section>
   </main>
 
   <!-- Footer with Legal Modals -->
@@ -498,56 +535,133 @@
       return parseFloat((bytes / Math.pow(k, i)).toFixed(2)) + ' ' + sizes[i];
     }
 
+        let targetMaxKB = 20;
+    const targetKbBadge = document.getElementById('targetKbBadge');
+    const autoFitStatus = document.getElementById('autoFitStatus');
+    const kbPresetBtns = document.querySelectorAll('.kb-preset-btn');
+
+    function syncPresetButtons() {
+      kbPresetBtns.forEach((btn) => {
+        const val = parseInt(btn.getAttribute('data-kb'), 10);
+        if (val === targetMaxKB) {
+          btn.className = 'kb-preset-btn px-2 py-1.5 rounded-lg text-[11px] font-bold border transition-colors bg-purple-600 text-white border-purple-600 shadow-sm';
+        } else {
+          btn.className = 'kb-preset-btn px-2 py-1.5 rounded-lg text-[11px] font-bold border transition-colors bg-slate-50 text-slate-700 border-slate-300 hover:border-purple-400';
+        }
+      });
+      if (targetKbBadge) {
+        targetKbBadge.textContent = targetMaxKB > 0 ? `Cap: ${targetMaxKB} KB` : 'Manual Mode';
+      }
+    }
+
+    kbPresetBtns.forEach((btn) => {
+      btn.addEventListener('click', () => {
+        targetMaxKB = parseInt(btn.getAttribute('data-kb'), 10);
+        syncPresetButtons();
+        if (currentFile) processImage();
+      });
+    });
+    syncPresetButtons();
+
+    function renderToBlob(img, scale, mime, q) {
+      return new Promise((resolve) => {
+        const canvas = document.createElement('canvas');
+        canvas.width = Math.max(1, Math.round(img.width * scale));
+        canvas.height = Math.max(1, Math.round(img.height * scale));
+        const ctx = canvas.getContext('2d');
+        if (mime === 'image/jpeg') {
+          ctx.fillStyle = '#ffffff';
+          ctx.fillRect(0, 0, canvas.width, canvas.height);
+        }
+        ctx.drawImage(img, 0, 0, canvas.width, canvas.height);
+        canvas.toBlob((blob) => resolve({ blob, w: canvas.width, h: canvas.height }), mime, q);
+      });
+    }
+
     function processImage() {
       if (!currentFile || !currentFile.type.startsWith('image/')) return;
 
       const reader = new FileReader();
       reader.onload = (event) => {
         const img = new Image();
-        img.onload = () => {
-          const canvas = document.createElement('canvas');
-          canvas.width = img.width;
-          canvas.height = img.height;
-          const ctx = canvas.getContext('2d');
-          ctx.drawImage(img, 0, 0);
-
+        img.onload = async () => {
           let targetMime = exportFormat.value === 'original' ? currentFile.type : exportFormat.value;
-          if (targetMime === 'image/png' && qualityRange.value < 100) {
-            targetMime = 'image/webp'; // Standardize WebP conversion for lossy size savings
+          if (targetMime === 'image/png' && (targetMaxKB > 0 || qualityRange.value < 100)) {
+            targetMime = 'image/jpeg';
           }
 
-          const quality = parseInt(qualityRange.value) / 100;
+          let finalResult = null;
+          let usedQuality = parseInt(qualityRange.value, 10) / 100;
+          let usedScale = 1.0;
 
-          canvas.toBlob((blob) => {
-            if (currentBlobUrl) URL.revokeObjectURL(currentBlobUrl);
-            currentBlobUrl = URL.createObjectURL(blob);
+          if (targetMaxKB > 0) {
+            const maxBytes = Math.floor(targetMaxKB * 1024 * 0.985);
+            const scales = [1.0, 0.85, 0.70, 0.55, 0.42, 0.30];
+            for (const sc of scales) {
+              let low = 0.12, high = 0.94, bestUnder = null, bestQ = 0.12;
+              for (let step = 0; step < 7; step++) {
+                const mid = (low + high) / 2;
+                const res = await renderToBlob(img, sc, targetMime, mid);
+                if (res.blob && res.blob.size <= maxBytes) {
+                  bestUnder = res;
+                  bestQ = mid;
+                  low = mid + 0.02;
+                } else {
+                  high = mid - 0.02;
+                }
+              }
+              if (bestUnder) {
+                finalResult = bestUnder;
+                usedQuality = bestQ;
+                usedScale = sc;
+                break;
+              }
+            }
+            if (!finalResult) {
+              finalResult = await renderToBlob(img, 0.25, targetMime, 0.12);
+              usedQuality = 0.12;
+              usedScale = 0.25;
+            }
+            const pct = Math.round(usedQuality * 100);
+            qualityRange.value = Math.min(100, Math.max(10, pct));
+            qualityLabel.textContent = `${pct}%`;
+            if (autoFitStatus) {
+              autoFitStatus.textContent = `Auto-fit: ${(finalResult.blob.size / 1024).toFixed(1)} KB (${finalResult.w}x${finalResult.h}px @ ${pct}% quality)`;
+            }
+          } else {
+            finalResult = await renderToBlob(img, 1.0, targetMime, usedQuality);
+            if (autoFitStatus) {
+              autoFitStatus.textContent = `Manual slider mode: ${(finalResult.blob.size / 1024).toFixed(1)} KB (${finalResult.w}x${finalResult.h}px)`;
+            }
+          }
 
-            // Update Preview Display
-            emptyState.classList.add('hidden');
-            previewImg.src = currentBlobUrl;
-            previewImg.classList.remove('hidden');
+          const blob = finalResult.blob;
+          if (currentBlobUrl) URL.revokeObjectURL(currentBlobUrl);
+          currentBlobUrl = URL.createObjectURL(blob);
 
-            // Update Comparison Statistics
-            const origSize = currentFile.size;
-            const compSize = blob.size;
-            const savings = Math.max(0, Math.round(((origSize - compSize) / origSize) * 100));
+          emptyState.classList.add('hidden');
+          previewImg.src = currentBlobUrl;
+          previewImg.classList.remove('hidden');
 
-            origSizeLabel.textContent = formatBytes(origSize);
-            compSizeLabel.textContent = formatBytes(compSize);
-            statsBox.classList.remove('hidden');
+          const origSize = currentFile.size;
+          const compSize = blob.size;
+          const savings = Math.max(0, Math.round(((origSize - compSize) / origSize) * 100));
 
-            savingsBadge.textContent = `-${savings}%`;
-            savingsBadge.classList.remove('hidden');
+          origSizeLabel.textContent = formatBytes(origSize);
+          compSizeLabel.textContent = formatBytes(compSize);
+          statsBox.classList.remove('hidden');
 
-            // Configure Download Button
-            const ext = targetMime.split('/')[1] || 'webp';
-            const baseName = currentFile.name.substring(0, currentFile.name.lastIndexOf('.')) || currentFile.name;
-            const newName = `${baseName}_optimized.${ext}`;
+          savingsBadge.textContent = targetMaxKB > 0 && compSize <= targetMaxKB * 1024
+            ? `-${savings}% | UNDER ${targetMaxKB}KB`
+            : `-${savings}%`;
+          savingsBadge.classList.remove('hidden');
 
-            downloadBtn.href = currentBlobUrl;
-            downloadBtn.download = newName;
-            downloadBtn.classList.remove('pointer-events-none', 'opacity-40');
-          }, targetMime, quality);
+          const ext = targetMime === 'image/jpeg' ? 'jpg' : (targetMime.split('/')[1] || 'webp');
+          const baseName = currentFile.name.substring(0, currentFile.name.lastIndexOf('.')) || currentFile.name;
+          const suffix = targetMaxKB > 0 ? `_under_${targetMaxKB}kb` : '_optimized';
+          downloadBtn.href = currentBlobUrl;
+          downloadBtn.download = `${baseName}${suffix}.${ext}`;
+          downloadBtn.classList.remove('pointer-events-none', 'opacity-40');
         };
         img.src = event.target.result;
       };
