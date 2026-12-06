@@ -1,3 +1,6 @@
+// PAUSED FOR ADSENSE REVIEW ? Affiliate partner banners disabled until AdSense approves syntraforge.me.
+// Re-enable by restoring the commented block below after approval.
+/*
 (function () {
   // Replace the `url` values below with your approved affiliate tracking links
   const PARTNERS = {
@@ -75,3 +78,4 @@
     initPartnerBanner();
   }
 })();
+*/

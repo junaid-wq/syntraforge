@@ -431,6 +431,8 @@ export default function App() {
 
       <footer className="border-t border-slate-900 bg-slate-950 py-6 text-center text-xs text-slate-500">
         <p>© 2026 SyntraForge. Pure client-side browser utilities for creators & editors.</p>
+      
+        <div className="border-t border-slate-800/80 mt-4 pt-3 text-xs text-slate-400">More Free Browser Tools: <a href="https://skewlux.dev/" className="underline hover:text-white">Skewlux (Input &amp; Display Labs)</a> ? <a href="https://hashvex.tech/" className="underline hover:text-white">HashVex (Video &amp; Audio Lab)</a> ? <a href="https://pdf.hashvex.tech/" className="underline hover:text-white">HashVex PDF (Compressor &amp; Redactor)</a></div>
       </footer>
     </div>
   );
