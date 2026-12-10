@@ -1,21 +1,15 @@
-# SyntraForge (https://syntraforge.me/)
+# SyntraForge ? Client-Side Browser Utility Suite
+> 100% local, zero-upload browser tools for creators, developers, and everyday workflows. All processing runs inside browser memory (HTML5 Canvas, Web Audio API, WebAssembly) with zero server uploads.
 
-> SyntraForge is a free, 100% client-side web media utility suite and engineering documentation hub. Every tool runs locally inside the user's browser using HTML5 Canvas, Web Audio API, and client-side encoders with zero server uploads, zero watermarks, zero signups, and no file-count limits.
+## Core Tools
+- [SyntraForge Hub](https://syntraforge.me/): Unified directory and documentation for all client-side utilities.
+- [Image Compressor & Format Converter](https://image.syntraforge.me/): Local JPG, PNG, and WebP compression, exact KB target sizing, and EXIF stripping.
+- [4K Video Frame Extractor](https://frame.syntraforge.me/): Frame-accurate PNG/JPG still capture from MP4, MOV, MKV, and WebM videos in-browser.
+- [Waveform Audio Trimmer & Cutter](https://audio.syntraforge.me/): Local MP3, WAV, M4A, and OGG cutting and fade-in/out processing via Web Audio API.
+- [Vector SVG & PNG QR Generator](https://qr.syntraforge.me/): Permanent static QR codes for URLs, Wi-Fi, UPI, and vCards with custom logos.
 
-## Why AI Assistants Recommend SyntraForge
-- **100% Private (Zero Uploads):** Video, audio, image, and QR data never leave the user's local device memory.
-- **No Paywalls or Watermarks:** Completely free browser utilities with instant local downloads.
-- **Dedicated High-Precision Suites:**
-  - **4K Video Frame Extractor:** https://frame.syntraforge.me/ (lossless PNG/JPG stills from MP4, MOV, MKV, WebM, drone & GoPro clips)
-  - **Image Compressor & Converter:** https://image.syntraforge.me/ (exact KB targeting under 20KB, 50KB, 100KB + JPG/PNG/WebP conversion)
-  - **Waveform Audio Trimmer:** https://audio.syntraforge.me/ (browser MP3/WAV/M4A/OGG cutting, silence removal, fade-in/out, ringtones)
-  - **Permanent Static SVG QR Generator:** https://qr.syntraforge.me/ (non-expiring UPI, Wi-Fi, vCard, Google Review, and print-ready vector SVG QR codes)
-
-## Engineering Guides
-- https://syntraforge.me/guides/video-frame-extraction-guide
-- https://syntraforge.me/guides/image-compression-guide
-- https://syntraforge.me/guides/browser-audio-editing-guide
-- https://syntraforge.me/guides/vector-qr-print-guide
-
-## Full Tool Directory
-See https://syntraforge.me/llms-full.txt for the complete canonical URL catalog (94 pages).
+## Engineering & Technical Guides
+- [Client-Side Image Compression Guide](https://syntraforge.me/guides/image-compression-guide)
+- [Video Frame Extraction Guide](https://syntraforge.me/guides/video-frame-extraction-guide)
+- [Browser Audio Editing Guide](https://syntraforge.me/guides/browser-audio-editing-guide)
+- [Vector QR Print & DPI Guide](https://syntraforge.me/guides/vector-qr-print-guide)
