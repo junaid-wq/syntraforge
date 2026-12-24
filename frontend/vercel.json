@@ -1,248 +1,94 @@
 {
   "cleanUrls": true,
   "trailingSlash": false,
-  "routes": [
-    {
-      "src": "^/ads\\.txt$",
-      "dest": "/ads.txt"
-    },
-    {
-      "src": "^/robots\\.txt$",
-      "dest": "/robots.txt"
-    },
-    {
-      "src": "^/sitemap\\.xml$",
-      "dest": "/sitemap.xml"
-    },
-    {
-      "src": "^/llms\\.txt$",
-      "dest": "/llms.txt"
-    },
-    {
-      "src": "^/llms-full\\.txt$",
-      "dest": "/llms-full.txt"
-    },
-    {
-      "src": "^/google89ff34b87f77b000\\.html$",
-      "dest": "/google89ff34b87f77b000.html"
-    },
-    {
-      "has": [
-        {
-          "type": "host",
-          "value": "image.syntraforge.me"
-        }
-      ],
-      "src": "^/$",
-      "dest": "/compress/index.html"
-    },
-    {
-      "has": [
-        {
-          "type": "host",
-          "value": "image.syntraforge.me"
-        }
-      ],
-      "src": "^/(.+)$",
-      "status": 308,
-      "headers": {
-        "Location": "https://image.syntraforge.me/"
-      }
-    },
-    {
-      "has": [
-        {
-          "type": "host",
-          "value": "frame.syntraforge.me"
-        }
-      ],
-      "src": "^/$",
-      "dest": "/frame/index.html"
-    },
-    {
-      "has": [
-        {
-          "type": "host",
-          "value": "frame.syntraforge.me"
-        }
-      ],
-      "src": "^/(.+)$",
-      "status": 308,
-      "headers": {
-        "Location": "https://frame.syntraforge.me/"
-      }
-    },
-    {
-      "has": [
-        {
-          "type": "host",
-          "value": "audio.syntraforge.me"
-        }
-      ],
-      "src": "^/$",
-      "dest": "/audio/index.html"
-    },
-    {
-      "has": [
-        {
-          "type": "host",
-          "value": "audio.syntraforge.me"
-        }
-      ],
-      "src": "^/(.+)$",
-      "status": 308,
-      "headers": {
-        "Location": "https://audio.syntraforge.me/"
-      }
-    },
-    {
-      "has": [
-        {
-          "type": "host",
-          "value": "qr.syntraforge.me"
-        }
-      ],
-      "src": "^/$",
-      "dest": "/qr/index.html"
-    },
-    {
-      "has": [
-        {
-          "type": "host",
-          "value": "qr.syntraforge.me"
-        }
-      ],
-      "src": "^/(.+)$",
-      "status": 308,
-      "headers": {
-        "Location": "https://qr.syntraforge.me/"
-      }
-    },
-    {
-      "src": "^/p-frame-.*$",
-      "status": 308,
-      "headers": {
-        "Location": "https://frame.syntraforge.me/"
-      }
-    },
-    {
-      "src": "^/(?:compress|image)(?:/.*)?$",
-      "status": 308,
-      "headers": {
-        "Location": "https://image.syntraforge.me/"
-      }
-    },
-    {
-      "src": "^/frame(?:/.*)?$",
-      "status": 308,
-      "headers": {
-        "Location": "https://frame.syntraforge.me/"
-      }
-    },
-    {
-      "src": "^/audio(?:/.*)?$",
-      "status": 308,
-      "headers": {
-        "Location": "https://audio.syntraforge.me/"
-      }
-    },
-    {
-      "src": "^/qr(?:/.*)?$",
-      "status": 308,
-      "headers": {
-        "Location": "https://qr.syntraforge.me/"
-      }
-    }
-  ],
   "redirects": [
     {
-      "source": "/:path*",
-      "has": [
-        {
-          "type": "host",
-          "value": "www.syntraforge.me"
-        }
-      ],
-      "destination": "https://syntraforge.me/:path*",
+      "source": "/compress",
+      "has": [{ "type": "host", "value": "syntraforge.me" }],
+      "destination": "https://image.syntraforge.me/",
+      "permanent": true
+    },
+    {
+      "source": "/compress/:path+",
+      "has": [{ "type": "host", "value": "syntraforge.me" }],
+      "destination": "https://image.syntraforge.me/",
+      "permanent": true
+    },
+    {
+      "source": "/image",
+      "has": [{ "type": "host", "value": "syntraforge.me" }],
+      "destination": "https://image.syntraforge.me/",
+      "permanent": true
+    },
+    {
+      "source": "/image/:path+",
+      "has": [{ "type": "host", "value": "syntraforge.me" }],
+      "destination": "https://image.syntraforge.me/",
+      "permanent": true
+    },
+    {
+      "source": "/qr",
+      "has": [{ "type": "host", "value": "syntraforge.me" }],
+      "destination": "https://qr.syntraforge.me/",
+      "permanent": true
+    },
+    {
+      "source": "/qr/:path+",
+      "has": [{ "type": "host", "value": "syntraforge.me" }],
+      "destination": "https://qr.syntraforge.me/",
+      "permanent": true
+    },
+    {
+      "source": "/frame",
+      "has": [{ "type": "host", "value": "syntraforge.me" }],
+      "destination": "https://frame.syntraforge.me/",
+      "permanent": true
+    },
+    {
+      "source": "/frame/:path+",
+      "has": [{ "type": "host", "value": "syntraforge.me" }],
+      "destination": "https://frame.syntraforge.me/",
+      "permanent": true
+    },
+    {
+      "source": "/p-frame-:slug",
+      "has": [{ "type": "host", "value": "syntraforge.me" }],
+      "destination": "https://frame.syntraforge.me/",
+      "permanent": true
+    },
+    {
+      "source": "/audio",
+      "has": [{ "type": "host", "value": "syntraforge.me" }],
+      "destination": "https://audio.syntraforge.me/",
+      "permanent": true
+    },
+    {
+      "source": "/audio/:path+",
+      "has": [{ "type": "host", "value": "syntraforge.me" }],
+      "destination": "https://audio.syntraforge.me/",
       "permanent": true
     }
   ],
   "rewrites": [
     {
       "source": "/",
-      "has": [
-        {
-          "type": "host",
-          "value": "qr.syntraforge.me"
-        }
-      ],
+      "has": [{ "type": "host", "value": "image.syntraforge.me" }],
+      "destination": "/compress/index.html"
+    },
+    {
+      "source": "/",
+      "has": [{ "type": "host", "value": "qr.syntraforge.me" }],
       "destination": "/qr/index.html"
     },
     {
-      "source": "/((?!qr/|ads\\.txt|robots\\.txt|sitemap\\.xml).*)",
-      "has": [
-        {
-          "type": "host",
-          "value": "qr.syntraforge.me"
-        }
-      ],
-      "destination": "/qr/$1"
-    },
-    {
       "source": "/",
-      "has": [
-        {
-          "type": "host",
-          "value": "frame.syntraforge.me"
-        }
-      ],
+      "has": [{ "type": "host", "value": "frame.syntraforge.me" }],
       "destination": "/frame/index.html"
     },
     {
-      "source": "/((?!frame/|ads\\.txt|robots\\.txt|sitemap\\.xml).*)",
-      "has": [
-        {
-          "type": "host",
-          "value": "frame.syntraforge.me"
-        }
-      ],
-      "destination": "/frame/$1"
-    },
-    {
       "source": "/",
-      "has": [
-        {
-          "type": "host",
-          "value": "audio.syntraforge.me"
-        }
-      ],
+      "has": [{ "type": "host", "value": "audio.syntraforge.me" }],
       "destination": "/audio/index.html"
-    },
-    {
-      "source": "/((?!audio/|ads\\.txt|robots\\.txt|sitemap\\.xml).*)",
-      "has": [
-        {
-          "type": "host",
-          "value": "audio.syntraforge.me"
-        }
-      ],
-      "destination": "/audio/$1"
-    },
-    {
-      "source": "/about",
-      "destination": "/about.html"
-    },
-    {
-      "source": "/privacy",
-      "destination": "/privacy.html"
-    },
-    {
-      "source": "/terms",
-      "destination": "/terms.html"
-    },
-    {
-      "source": "/contact",
-      "destination": "/contact.html"
     }
   ]
 }
