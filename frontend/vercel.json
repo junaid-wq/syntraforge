@@ -52,6 +52,30 @@
       "src": "^/guides/([^/.]+)$",
       "dest": "/guides/$1.html"
     },
-    { "handle": "filesystem" }
+    { "handle": "filesystem" },
+    {
+      "src": "^/(?!\\.well-known/)[^.]+$",
+      "has": [{ "type": "host", "value": "image.syntraforge.me" }],
+      "status": 308,
+      "headers": { "Location": "https://image.syntraforge.me/" }
+    },
+    {
+      "src": "^/(?!\\.well-known/)[^.]+$",
+      "has": [{ "type": "host", "value": "qr.syntraforge.me" }],
+      "status": 308,
+      "headers": { "Location": "https://qr.syntraforge.me/" }
+    },
+    {
+      "src": "^/(?!\\.well-known/)[^.]+$",
+      "has": [{ "type": "host", "value": "frame.syntraforge.me" }],
+      "status": 308,
+      "headers": { "Location": "https://frame.syntraforge.me/" }
+    },
+    {
+      "src": "^/(?!\\.well-known/)[^.]+$",
+      "has": [{ "type": "host", "value": "audio.syntraforge.me" }],
+      "status": 308,
+      "headers": { "Location": "https://audio.syntraforge.me/" }
+    }
   ]
 }
