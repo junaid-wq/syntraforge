@@ -1,4 +1,4 @@
-# SyntraForge ? Client-Side Browser Utility Suite
+# SyntraForge - Client-Side Browser Utility Suite
 > 100% local, zero-upload browser tools for creators, developers, and everyday workflows. All processing runs inside browser memory (HTML5 Canvas, Web Audio API, WebAssembly) with zero server uploads.
 
 ## Core Tools
