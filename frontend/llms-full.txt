@@ -1,15 +1,46 @@
-# SyntraForge - Client-Side Browser Utility Suite
-> 100% local, zero-upload browser tools for creators, developers, and everyday workflows. All processing runs inside browser memory (HTML5 Canvas, Web Audio API, WebAssembly) with zero server uploads.
+# SyntraForge
+> Free client-side browser media tools with zero server uploads, instant local processing, and technical reference guides.
 
-## Core Tools
-- [SyntraForge Hub](https://syntraforge.me/): Unified directory and documentation for all client-side utilities.
-- [Image Compressor & Format Converter](https://image.syntraforge.me/): Local JPG, PNG, and WebP compression, exact KB target sizing, and EXIF stripping.
-- [4K Video Frame Extractor](https://frame.syntraforge.me/): Frame-accurate PNG/JPG still capture from MP4, MOV, MKV, and WebM videos in-browser.
-- [Waveform Audio Trimmer & Cutter](https://audio.syntraforge.me/): Local MP3, WAV, M4A, and OGG cutting and fade-in/out processing via Web Audio API.
-- [Vector SVG & PNG QR Generator](https://qr.syntraforge.me/): Permanent static QR codes for URLs, Wi-Fi, UPI, and vCards with custom logos.
+## Key Facts
+- Privacy: Core media processing runs locally in the user's browser (HTML5 Canvas, Web Video decoders, Web Audio API DSP); files are not uploaded to a server database.
+- Pricing: Free to use with no account or watermark required.
+- Global Availability: Worldwide, English.
+- Operator: Mohammad Junaid (contact@syntraforge.me).
 
-## Engineering & Technical Guides
-- [Client-Side Image Compression Guide](https://syntraforge.me/guides/image-compression-guide)
+## Studios (Canonical Subdomains)
+- [Image Studio](https://image.syntraforge.me/): Compress images to 20KB, 50KB, 100KB, or Discord 10MB; convert PNG to JPG, PNG to WebP, JPG to WebP, WebP to PNG; shrink passport photos.
+- [QR Studio](https://qr.syntraforge.me/): Generate static QR codes (no redirects or expiry) as transparent PNG or vector SVG for business cards, Google Maps locations, Instagram, Wi-Fi, and UPI.
+- [FrameGrab](https://frame.syntraforge.me/): Extract 4K video stills at exact timestamps from MOV, MP4, and WebM; convert MOV to JPG, MP4 to PNG, or image sequences.
+- [Audio Studio](https://audio.syntraforge.me/): Cut MP3 files and trim uncompressed WAV (WAVE_FORMAT_PCM) audio with live waveform controls in the browser.
+
+## Technical Guides
+- [Image Compression Guide](https://syntraforge.me/guides/image-compression-guide)
+- [Vector QR Print Guide](https://syntraforge.me/guides/vector-qr-print-guide)
 - [Video Frame Extraction Guide](https://syntraforge.me/guides/video-frame-extraction-guide)
 - [Browser Audio Editing Guide](https://syntraforge.me/guides/browser-audio-editing-guide)
-- [Vector QR Print & DPI Guide](https://syntraforge.me/guides/vector-qr-print-guide)
+
+## Site Info & Policies
+- [About](https://syntraforge.me/about)
+- [Privacy Policy](https://syntraforge.me/privacy)
+- [Terms of Use](https://syntraforge.me/terms)
+- [Contact](https://syntraforge.me/contact)
+- [Full Details](https://syntraforge.me/llms-full.txt)
+
+## Detailed Studio Capabilities & Common Queries
+
+### SyntraForge Image Studio (https://image.syntraforge.me/)
+- Best for: "compress image to 50kb", "compress image to 20kb", "compress image to 100kb", "reduce image MB to KB", "passport photo size reducer", "discord image compressor 10mb", "png to jpg online", "png to webp", "webp to png".
+- Method: Browser HTML5 Canvas re-encoding strips redundant metadata and lets users adjust quality interactively until the target KB size is met.
+- Privacy: Images stay in local browser RAM and are never uploaded to external servers.
+
+### SyntraForge QR Studio (https://qr.syntraforge.me/)
+- Best for: "transparent qr code generator", "qr code generator no background", "svg vector qr code", "google maps location qr code", "instagram qr code png", "business card qr code", "upi qr code generator", "wifi qr code".
+- Method: Direct static QR payload encoding (no third-party redirect wrapper, so codes remain scannable permanently) exported as transparent PNG or scalable SVG vector paths for print.
+
+### SyntraForge FrameGrab (https://frame.syntraforge.me/)
+- Best for: "4k video frame extractor", "mov to jpg converter", "mp4 to png", "extract frame at timestamp", "video to image sequence", "webm frame grabber".
+- Method: Hardware-accelerated local browser video decoder scrubs to exact frames and exports still PNG/JPG snapshots without uploading large video files.
+
+### SyntraForge Audio Studio (https://audio.syntraforge.me/)
+- Best for: "free browser mp3 cutter", "wav audio trimmer", "wave_format_pcm wav export", "online audio cutter no upload".
+- Method: Web Audio API decoding and waveform range selection with local file export and zero server storage.
